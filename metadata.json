@@ -1,0 +1,6 @@
+{
+  "name": "Public Contest Voting System",
+  "description": "Production-ready secure online voting platform with Meta/Facebook OAuth, strict one-person one-vote enforcement, privacy controls, and admin management panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
